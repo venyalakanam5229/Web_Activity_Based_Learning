@@ -240,3 +240,7 @@
 
 </body>
 </html>
+
+
+<img width="1920" height="1280" alt="WhatsApp Image 2026-12-10 at 11 00 26 PM" src="https://github.com/user-attachments/assets/7f637aad-b303-4a6d-83a5-70d9b38c8c1a" />
+
